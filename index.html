@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia Completo do Shih Tzu | Shih Tzu Feliz</title>
+<meta name="description" content="O guia em PDF para acabar com xixi fora do lugar, latidos, mordidas e ansiedade de separação do seu Shih Tzu. Método Colo Calmo, só reforço positivo. A partir de R$ 10,90, com garantia de 7 dias.">
+<meta name="theme-color" content="#d65680">
+<link rel="preload" as="image" href="img/hero-guia.webp">
+
+<!-- META PIXEL: colar aqui o código base (init + PageView) quando o Metinha enviar o ID -->
+
+<script>
+/* ==========================================================
+   PREÇOS E CHECKOUT (edite só aqui)
+   - Elementos com data-preco="basico|basicoAncora|completo|completoAncora|upgrade|diferenca"
+     são preenchidos a partir de window.PRECOS (o HTML já traz o texto correto como reserva).
+   - Cada <a class="cta-compra" data-checkout="basico|upgrade|completo"> recebe o link
+     do checkout correspondente, preservando a query string da página (UTMs).
+   ========================================================== */
+window.PRECOS = { basico: "10,90", basicoAncora: "47", completo: "29,90", completoAncora: "97", upgrade: "18,90" };
+const CHECKOUT_BASICO   = "#"; // PLACEHOLDER: link do checkout do Básico (R$ 10,90) — vem depois
+const CHECKOUT_UPGRADE  = "#"; // PLACEHOLDER: link do checkout do Completo com desconto do pop-up (R$ 18,90) — vem depois
+const CHECKOUT_COMPLETO = "#"; // PLACEHOLDER: link do checkout do Completo (R$ 29,90) — vem depois
+</script>
+
+<style>
+:root{
+  --rosa:#d65680;--rosa-esc:#b23d66;--rosa-claro:#fdecf2;--rosa-borda:#f4c6d6;
+  --marrom:#5c3a28;--marrom-2:#8a5a3c;--creme:#fff6ec;--creme-2:#fbeedd;
+  --texto:#3b2a20;--suave:#7a6558;--borda:#eedfd2;--verde:#2f9e5b;--vermelho:#d23b3b;
+  --dourado:#f2b33d;--sombra:0 6px 22px rgba(92,58,40,.10);--sombra-forte:0 14px 40px rgba(178,61,102,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.6;font-size:16px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--rosa-esc)}
+h1,h2,h3{color:var(--marrom);line-height:1.2;letter-spacing:-.01em}
+h2{font-size:27px;margin-bottom:14px}
+h3{font-size:20px;margin-bottom:8px}
+p+p{margin-top:12px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.estreito{max-width:720px;margin:0 auto}
+.centro{text-align:center}
+.cor{color:var(--rosa)}
+.nowrap{white-space:nowrap}
+section{padding:52px 0}
+.sec-creme{background:var(--creme)}
+.sec-rosa{background:var(--rosa-claro)}
+.sub-sec{color:var(--suave);font-size:16.5px;max-width:640px;margin:0 auto 26px}
+.etiqueta{display:inline-block;background:var(--rosa-claro);color:var(--rosa-esc);font-weight:800;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:12px}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--rosa);color:#fff;text-decoration:none;font-weight:800;font-size:17px;letter-spacing:.02em;padding:16px 26px;border-radius:12px;border:0;cursor:pointer;box-shadow:0 6px 0 var(--rosa-esc),0 10px 24px rgba(214,86,128,.3);transition:transform .12s,box-shadow .12s;text-align:center;line-height:1.25;font-family:inherit}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--rosa-esc)}
+.btn-bloco{display:flex;width:100%}
+.btn-sec{background:#fff;color:var(--marrom);border:2px solid var(--marrom-2);box-shadow:0 4px 0 #e4d3c4}
+.btn-sec:active{box-shadow:0 1px 0 #e4d3c4}
+.cta-centro{text-align:center;margin-top:28px}
+
+/* 1. Barra de urgência */
+.urgencia{background:var(--marrom);color:#fff;font-size:13.5px;font-weight:700;text-align:center;padding:9px 12px;line-height:1.35}
+.urgencia b{color:var(--dourado)}
+.urgencia a{color:#fff}
+.topo{border-bottom:1px solid var(--borda);background:#fff}
+.topo .wrap{display:flex;align-items:center;justify-content:center;height:58px}
+.marca{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:23px;color:var(--marrom);text-decoration:none;letter-spacing:-.01em}
+.marca span{color:var(--rosa)}
+
+/* 2. Hero */
+.hero{padding:18px 0 34px}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:22px}
+.galeria-principal{border-radius:16px;overflow:hidden;background:var(--rosa-claro);aspect-ratio:1/1}
+.galeria-principal img{width:100%;height:100%;object-fit:contain}
+.miniaturas{display:flex;gap:8px;margin-top:10px;overflow-x:auto}
+.miniaturas button{flex:0 0 66px;height:66px;border:2px solid transparent;border-radius:10px;overflow:hidden;background:var(--creme);cursor:pointer;padding:0}
+.miniaturas button.ativo{border-color:var(--rosa)}
+.miniaturas img{width:100%;height:100%;object-fit:cover}
+.nota{display:flex;align-items:center;gap:6px;font-size:13.5px;color:var(--suave);flex-wrap:wrap}
+.estrelas{color:var(--dourado);letter-spacing:1px;font-size:15px}
+.hero h1{font-size:30px;margin:6px 0 4px}
+.hero .lead{color:var(--suave);font-size:15.5px;margin-bottom:12px}
+.beneficios{list-style:none;margin:6px 0 16px}
+.beneficios li{display:flex;gap:9px;padding:4px 0;font-size:15.5px}
+.beneficios li::before{content:"✓";flex:0 0 22px;height:22px;border-radius:6px;background:var(--verde);color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.divisor{display:flex;align-items:center;gap:10px;font-weight:900;font-size:13px;letter-spacing:.06em;color:var(--marrom);text-transform:uppercase;margin:16px 0 10px;text-align:center}
+.divisor::before,.divisor::after{content:"";flex:1;height:3px;border-radius:3px;background:var(--rosa)}
+.presentes-img{border-radius:12px;border:1px solid var(--rosa-borda)}
+.resumo-precos{border:2px solid var(--rosa-borda);border-radius:14px;padding:14px;margin:16px 0 14px;background:#fff}
+.resumo-linha{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0}
+.resumo-linha+.resumo-linha{border-top:1px dashed var(--borda)}
+.resumo-linha .nome{font-weight:800;color:var(--marrom);font-size:15px;line-height:1.3}
+.resumo-linha .nome small{display:block;font-weight:500;color:var(--suave);font-size:12.5px}
+.resumo-linha .val{text-align:right;white-space:nowrap}
+.resumo-linha .val s{color:var(--suave);font-size:13px;margin-right:4px}
+.resumo-linha .val b{font-size:21px;color:var(--rosa-esc)}
+.resumo-linha.destaque .nome::after{content:"MAIS ESCOLHIDO";display:inline-block;margin-left:6px;background:var(--dourado);color:var(--marrom);font-size:10px;font-weight:900;padding:2px 7px;border-radius:999px;vertical-align:2px;letter-spacing:.04em}
+.mini-deps{margin:18px 0 6px;display:grid;gap:10px}
+.mini-dep{display:flex;gap:12px;align-items:flex-start;background:var(--creme);border-radius:12px;padding:11px 12px}
+.mini-dep img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:0 0 46px}
+.mini-dep p{font-size:14px;line-height:1.45}
+.mini-dep small{display:block;color:var(--suave);font-style:italic;font-size:12.5px;margin-top:3px}
+.acordeao details{border-bottom:1px solid var(--borda)}
+.acordeao summary{list-style:none;cursor:pointer;padding:14px 30px 14px 0;font-weight:800;color:var(--marrom);position:relative;font-size:15.5px}
+.acordeao summary::-webkit-details-marker{display:none}
+.acordeao summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:22px;color:var(--rosa);font-weight:700}
+.acordeao details[open] summary::after{content:"−"}
+.acordeao .conteudo{padding:0 0 16px;font-size:15px}
+.incluso-lista{list-style:none}
+.incluso-lista li{padding:9px 0;border-bottom:1px dashed var(--borda);font-size:14.5px;line-height:1.45}
+.incluso-lista li:last-child{border-bottom:0}
+.incluso-lista .preco-gratis{white-space:nowrap;font-weight:800;color:var(--verde)}
+.incluso-lista .preco-gratis s{color:var(--suave);font-weight:500;margin-right:4px}
+.selos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.selo{display:flex;align-items:center;gap:8px;background:var(--creme);border-radius:10px;padding:9px 10px;font-size:13px;font-weight:700;color:var(--marrom);line-height:1.25}
+.selo i{font-style:normal;font-size:19px}
+
+/* Faixa de confiança */
+.faixa{background:var(--rosa);color:#fff;font-weight:800;font-size:14.5px;overflow:hidden;white-space:nowrap;padding:11px 0}
+.faixa-trilho{display:inline-flex;gap:34px;animation:rolar 32s linear infinite;padding-left:34px}
+.faixa-trilho span::after{content:"🐾";margin-left:34px}
+@keyframes rolar{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.faixa-trilho{animation:none}}
+
+/* 3. Carta e dores */
+.carta{background:#fff;border:1px solid var(--borda);border-radius:18px;padding:26px 20px;box-shadow:var(--sombra)}
+.carta-topo{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+.carta-topo img{width:78px;height:78px;border-radius:50%;object-fit:cover;border:3px solid var(--rosa-borda)}
+.carta-topo b{display:block;color:var(--marrom);font-size:17px}
+.carta-topo small{color:var(--suave);font-size:13.5px;line-height:1.4;display:block}
+.carta p{font-size:16.5px}
+.carta .assinatura{font-family:Georgia,serif;font-style:italic;font-size:21px;color:var(--rosa-esc);margin-top:18px}
+.destaque-frase{background:var(--rosa-claro);border-left:4px solid var(--rosa);padding:12px 14px;border-radius:0 10px 10px 0;font-weight:700;color:var(--marrom);margin:16px 0}
+.dores{margin-top:40px;display:grid;gap:30px}
+.dor{display:grid;gap:16px;align-items:center}
+.dor img{border-radius:16px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.dor h3{font-size:22px}
+.dor h3 .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--rosa);color:#fff;font-size:17px;margin-right:8px;vertical-align:2px}
+.dor p{font-size:16px}
+
+/* 4. Mecanismo */
+.mecanismo{background:linear-gradient(180deg,var(--marrom) 0,#704a33 100%);color:#fff}
+.mecanismo h2,.mecanismo h3{color:#fff}
+.mecanismo .etiqueta{background:rgba(255,255,255,.14);color:#ffd9e6}
+.mecanismo p{color:#f6e8dc}
+.mec-caixa{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:18px;margin:22px 0}
+.mec-caixa ul{list-style:none;display:grid;gap:8px;margin-top:8px}
+.mec-caixa li{display:flex;gap:9px;color:#fbefe5;font-size:15.5px}
+.mec-caixa li::before{content:"⚠";color:var(--dourado)}
+.passos{display:grid;gap:12px;margin-top:20px;counter-reset:p}
+.passo{background:#fff;color:var(--texto);border-radius:14px;padding:16px 16px 16px 62px;position:relative;counter-increment:p}
+.passo::before{content:counter(p);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--rosa);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+.passo b{color:var(--marrom);display:block;font-size:16.5px}
+.passo span{font-size:14.5px;color:var(--suave)}
+
+/* 5. Blocos de solução */
+.solucao{display:grid;gap:20px;align-items:center;padding:26px 0}
+.solucao+.solucao{border-top:1px solid var(--borda)}
+.solucao-img{position:relative}
+.solucao-img img{border-radius:16px;width:100%;aspect-ratio:1/1;object-fit:cover}
+.solucao-img .faixinha{position:absolute;left:12px;right:12px;top:12px;background:rgba(255,255,255,.94);border-radius:8px;text-align:center;padding:7px 8px;font-size:19px;line-height:1.2;color:var(--marrom);font-weight:600}
+.solucao-img .faixinha b{display:block;color:var(--rosa);font-weight:900}
+.solucao h2{font-size:25px}
+.solucao .passo-tag{display:inline-block;font-size:12.5px;font-weight:800;color:var(--verde);background:#e8f6ee;border-radius:999px;padding:4px 10px;margin-bottom:10px}
+
+/* 6. Depoimentos */
+.deps{display:grid;gap:18px}
+.dep{background:#fff;border-radius:16px;overflow:hidden;box-shadow:var(--sombra);border:1px solid var(--borda);display:flex;flex-direction:column}
+.dep img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.dep-corpo{padding:16px 18px 20px;text-align:center}
+.dep-corpo h3{font-size:18px;margin:4px 0 8px}
+.dep-corpo p{font-size:15px}
+.dep-corpo .autor{margin-top:10px;font-weight:800;font-style:italic;color:var(--marrom);font-size:14px}
+.dep-corpo .autor small{display:block;font-weight:500;color:var(--suave);font-style:normal}
+.deps-texto{display:grid;gap:14px;margin-top:20px}
+.dep-texto{background:var(--creme);border-radius:14px;padding:16px 18px}
+.dep-texto p{font-size:15px}
+.dep-texto .autor{font-weight:800;color:var(--marrom);font-size:14px;margin-top:8px}
+.dep-texto .autor small{font-weight:500;color:var(--suave)}
+
+/* 7. Estatísticas */
+.stats{display:grid;gap:12px;max-width:560px;margin:0 auto}
+.stat{display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--borda);padding:12px 0}
+.anel{--p:90;flex:0 0 76px;height:76px;border-radius:50%;background:conic-gradient(var(--rosa) calc(var(--p)*1%),#f3e3ea 0);display:flex;align-items:center;justify-content:center}
+.anel b{width:60px;height:60px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--rosa-esc);font-weight:900}
+.stat p{font-size:15.5px}
+.nota-pesquisa{font-size:12.5px;color:var(--suave);text-align:center;max-width:560px;margin:14px auto 0}
+
+/* 8. Tabela */
+.tabela-wrap{overflow-x:auto;margin:0 -4px;padding:4px}
+table.comp{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;min-width:340px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:var(--sombra)}
+.comp th,.comp td{padding:11px 8px;text-align:center;border-bottom:1px solid var(--borda);vertical-align:middle}
+.comp thead th{background:var(--creme-2);color:var(--marrom);font-size:13px;line-height:1.25}
+.comp thead th.nos{background:var(--rosa);color:#fff}
+.comp td:first-child{text-align:left;font-weight:700;color:var(--marrom);line-height:1.3}
+.comp td.nos{background:var(--rosa-claro);font-weight:800}
+.comp tr:last-child td{border-bottom:0}
+.sim{color:var(--verde);font-weight:900;font-size:18px}
+.nao{color:var(--vermelho);font-weight:900;font-size:18px}
+.comp small{display:block;font-size:11.5px;color:var(--suave);font-weight:500}
+
+/* 9. Oferta / planos */
+#oferta{scroll-margin-top:8px;background:linear-gradient(180deg,var(--rosa-claro),#fff 340px)}
+.planos{display:grid;grid-template-columns:1fr;gap:30px;max-width:860px;margin:30px auto 0}
+.plano{position:relative;display:flex;flex-direction:column;border:1.5px solid var(--borda);background:#fff;border-radius:18px;padding:28px 18px 22px;text-align:center;box-shadow:var(--sombra)}
+.plano-completo{border:3px solid var(--rosa);box-shadow:var(--sombra-forte);background:linear-gradient(180deg,var(--rosa-claro),#fff 200px)}
+.plano-selo{position:absolute;top:-16px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--marrom);color:var(--dourado);font-size:12.5px;font-weight:900;padding:6px 16px;border-radius:999px;letter-spacing:.06em}
+.plano-img{width:230px;height:230px;object-fit:contain;margin:4px auto 6px}
+.plano-basico .plano-img{width:140px;height:196px;object-fit:cover;border-radius:4px;margin:8px auto 14px;box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.plano-nome{font-size:15px;font-weight:900;letter-spacing:.14em;color:var(--rosa-esc)}
+.plano-preco{display:flex;align-items:baseline;justify-content:center;gap:10px;margin:4px 0 2px}
+.plano-preco b{font-size:44px;font-weight:900;color:var(--marrom);letter-spacing:-.03em;line-height:1.05}
+.plano-preco s{font-size:19px;color:var(--vermelho)}
+.plano-sub{font-size:14px;color:var(--suave);margin-bottom:10px}
+.plano-lista{list-style:none;text-align:left;font-size:15px;margin:0 0 20px;flex:1}
+.plano-lista li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--borda);line-height:1.4}
+.plano-lista li:last-child{border-bottom:0}
+.plano-lista li::before{content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--verde);color:#fff;font-weight:900;font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.plano-lista li .gratis{margin-left:auto;white-space:nowrap;font-weight:800;color:var(--verde);font-size:13.5px;padding-left:6px}
+.plano-lista li .gratis s{color:var(--suave);font-weight:500;margin-right:3px}
+.plano-lista li.bonus{font-weight:700;color:var(--marrom)}
+.plano-lista li.nao-incl{color:#b0a49a}
+.plano-lista li.nao-incl>span:first-child{text-decoration:line-through}
+.plano-lista li.nao-incl::before{content:"✕";background:#efe6de;color:#b0a49a}
+.plano-lista li.nao-incl .tag{margin-left:auto;text-decoration:none;font-size:11.5px;font-weight:800;color:#b0a49a;white-space:nowrap;padding-left:6px}
+.btn-plano{width:100%;margin-top:auto}
+.seguro{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13.5px;font-weight:700;color:var(--suave);margin-top:12px}
+.garantia{display:flex;gap:16px;align-items:center;max-width:860px;margin:30px auto 0;background:#fff;border:2px dashed var(--verde);border-radius:16px;padding:18px}
+.garantia-selo{flex:0 0 86px;height:86px;border-radius:50%;background:var(--verde);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;line-height:1;box-shadow:0 0 0 5px #d9f0e2}
+.garantia-selo b{font-size:30px}
+.garantia-selo small{font-size:10.5px;letter-spacing:.05em}
+.garantia h3{font-size:18px;margin-bottom:4px}
+.garantia p{font-size:14.5px}
+.oferta-selos{max-width:860px;margin:16px auto 0;grid-template-columns:1fr 1fr}
+
+/* 10. FAQ e rodapé */
+.faq{max-width:760px;margin:0 auto}
+.faq summary{font-size:16px}
+.rodape{background:var(--marrom);color:#e9d8ca;padding:36px 0 96px;text-align:center;font-size:13px}
+.rodape .marca{color:#fff;display:inline-block;margin-bottom:10px}
+.rodape .marca span{color:#ffb3cc}
+.rodape nav{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.rodape nav a{color:#fff}
+.rodape p{max-width:720px;margin:10px auto 0;line-height:1.55}
+
+/* CTA fixo (mobile) */
+.fixo{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--borda);padding:10px 14px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .25s}
+.fixo.ativo{transform:none}
+.fixo .btn{width:100%;padding:14px;font-size:16px}
+
+/* Pop-up de upgrade */
+.popup-fundo{position:fixed;inset:0;background:rgba(40,22,14,.7);display:flex;align-items:center;justify-content:center;padding:16px;z-index:1000;overflow-y:auto}
+.popup-fundo[hidden]{display:none}
+.popup{position:relative;background:#fff;border-radius:18px;max-width:430px;width:100%;padding:26px 20px 20px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.4);margin:auto;border-top:6px solid var(--rosa)}
+.popup-x{position:absolute;top:6px;right:8px;width:44px;height:44px;border:0;background:none;font-size:30px;line-height:1;color:#8a7a70;cursor:pointer}
+.popup-img{width:100%;max-width:330px;height:auto;margin:0 auto 8px;border-radius:10px}
+.popup-tag{display:inline-block;background:var(--vermelho);color:#fff;font-weight:900;font-size:12px;letter-spacing:.06em;padding:5px 11px;border-radius:999px;margin-bottom:10px}
+.popup h2{font-size:23px;line-height:1.22;margin-bottom:8px}
+.popup h2 b{color:var(--rosa-esc)}
+.popup-sub{font-size:15px;color:var(--suave);margin-bottom:8px}
+.popup-precos{display:flex;align-items:baseline;justify-content:center;gap:10px;margin-bottom:12px}
+.popup-precos s{color:var(--vermelho);font-size:18px}
+.popup-precos b{color:var(--marrom);font-size:36px;font-weight:900;letter-spacing:-.02em}
+.popup-lista{list-style:none;text-align:left;font-size:14.5px;background:var(--creme);border:1px solid var(--borda);border-radius:12px;padding:8px 14px;line-height:1.35}
+.popup-lista li{display:flex;gap:8px;padding:5px 0}
+.popup-lista li::before{content:"🎁"}
+.popup-lista li:first-child::before{content:"✓";color:var(--verde);font-weight:900}
+.popup .btn{display:flex;width:100%;margin-top:16px;font-size:17px;padding:16px 12px}
+.popup-nao{display:inline-block;margin-top:14px;padding:6px;font-size:13.5px;color:#8a7a70;text-decoration:underline}
+body.popup-aberto{overflow:hidden}
+body.popup-aberto .fixo{transform:translateY(110%)}
+
+/* Desktop */
+@media (min-width:760px){
+  h2{font-size:34px}
+  section{padding:72px 0}
+  .hero{padding:34px 0 52px}
+  .hero-grid{grid-template-columns:1.08fr 1fr;gap:44px;align-items:start}
+  .galeria{position:sticky;top:16px}
+  .miniaturas button{flex-basis:80px;height:80px}
+  .hero h1{font-size:36px}
+  .dor{grid-template-columns:1fr 1.15fr;gap:34px}
+  .dor:nth-child(even) .dor-img{order:2}
+  .solucao{grid-template-columns:1fr 1fr;gap:48px;padding:40px 0}
+  .solucao:nth-child(even) .solucao-img{order:2}
+  .solucao h2{font-size:30px}
+  .deps{grid-template-columns:repeat(3,1fr)}
+  .deps-texto{grid-template-columns:repeat(3,1fr)}
+  .passos{grid-template-columns:1fr 1fr}
+  .carta{padding:38px 44px}
+  .planos{grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+  .plano-basico{order:1}
+  .plano-completo{order:2}
+  .plano{padding:32px 26px 26px}
+  .oferta-selos{grid-template-columns:repeat(4,1fr)}
+  .comp th,.comp td{padding:14px 12px;font-size:15px}
+  .fixo{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- 1. Barra de urgência -->
+<div class="urgencia">🔥 Oferta de lançamento: planos a partir de <b><span data-preco="basico">R$&nbsp;10,90</span></b> · Completo com 5 presentes por <b><span data-preco="completo">R$&nbsp;29,90</span></b> · <a href="#oferta">Ver planos</a></div>
+
+<header class="topo">
+  <div class="wrap"><a class="marca" href="#">🐾 Shih Tzu <span>Feliz</span></a></div>
+</header>
+
+<!-- 2. Hero de produto -->
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div class="galeria">
+      <div class="galeria-principal">
+        <img id="fotoPrincipal" src="img/hero-guia.webp" width="1000" height="1000" alt="Mockup do Guia Completo do Shih Tzu com os 5 guias bônus" fetchpriority="high">
+      </div>
+      <div class="miniaturas" aria-label="Mais imagens do produto">
+        <button type="button" class="ativo" data-src="img/hero-guia.webp" data-alt="Mockup do Guia Completo do Shih Tzu com os 5 guias bônus"><img src="img/hero-guia.webp" width="1000" height="1000" alt="Guia e bônus" loading="lazy"></button>
+        <button type="button" data-src="img/capa-guia.webp" data-alt="Capa do Guia Completo do Shih Tzu, da Dra. Marina Albuquerque"><img src="img/capa-guia.webp" width="700" height="980" alt="Capa do guia" loading="lazy"></button>
+        <button type="button" data-src="img/bonus-todos.webp" data-alt="Os 5 guias bônus do Plano Completo"><img src="img/bonus-todos.webp" width="1000" height="380" alt="Os 5 bônus" loading="lazy"></button>
+        <button type="button" data-src="img/dep-1.webp" data-alt="Tutora abraçada ao seu cachorro"><img src="img/dep-1.webp" width="600" height="600" alt="Tutora e cachorro" loading="lazy"></button>
+        <button type="button" data-src="img/solucao-1.webp" data-alt="Cachorro tranquilo descansando no sofá"><img src="img/solucao-1.webp" width="400" height="300" alt="Cachorro no sofá" loading="lazy"></button>
+      </div>
+    </div>
+
+    <div class="hero-info">
+      <div class="nota"><span class="estrelas" aria-hidden="true">★★★★★</span> <b>4,9/5</b> · +12.400 tutores de Shih Tzu</div>
+      <h1>Guia Completo do Shih Tzu</h1>
+      <p class="lead">O método da Dra. Marina Albuquerque para ter um Shih Tzu calmo, educado e feliz, mesmo morando em apartamento e passando o dia fora.</p>
+      <ul class="beneficios">
+        <li>Acaba com o xixi fora do lugar, as mordidas e os pulos</li>
+        <li>Ensina o seu Shih Tzu a ficar sozinho sem chorar nem latir</li>
+        <li>Só reforço positivo: nada de gritos, castigos ou métodos agressivos</li>
+        <li>Serve para filhotes, adultos e idosos</li>
+        <li>PDF com acesso imediato por e-mail, leia no celular</li>
+      </ul>
+
+      <div class="divisor">Hoje: 5 presentes no Plano Completo</div>
+      <img class="presentes-img" src="img/bonus-todos.webp" width="1000" height="380" alt="Capas dos 5 presentes: Adestramento Básico em 7 Dias, Ansiedade e Latidos, Cardápio e Alimentos Proibidos, Tosa Higiênica em Casa e Cuidados com a Saúde" loading="lazy">
+
+      <div class="resumo-precos">
+        <div class="resumo-linha">
+          <span class="nome">Básico<small>Só o guia</small></span>
+          <span class="val"><s data-preco="basicoAncora">R$&nbsp;47</s> <b data-preco="basico">R$&nbsp;10,90</b></span>
+        </div>
+        <div class="resumo-linha destaque">
+          <span class="nome">Completo<small>Guia + 5 presentes</small></span>
+          <span class="val"><s data-preco="completoAncora">R$&nbsp;97</s> <b data-preco="completo">R$&nbsp;29,90</b></span>
+        </div>
+      </div>
+      <a class="btn btn-bloco ir-oferta" href="#oferta">Escolher meu plano ↓</a>
+
+      <div class="mini-deps">
+        <div class="mini-dep"><img src="img/mini-1.webp" width="160" height="160" alt="Foto de Juliana R." loading="lazy"><p>“Ele fazia xixi no tapete da sala toda vez que eu saía. Em duas semanas com o guia, parou. Não acreditei.”<small>Juliana R., São Paulo/SP</small></p></div>
+        <div class="mini-dep"><img src="img/mini-2.webp" width="160" height="160" alt="Foto de Cláudia M." loading="lazy"><p>“A Mel pulava e mordiscava todo mundo que chegava. Hoje ela senta e espera o carinho.”<small>Cláudia M., Belo Horizonte/MG</small></p></div>
+        <div class="mini-dep"><img src="img/mini-3.webp" width="160" height="160" alt="Foto de Roberto S." loading="lazy"><p>“Achei que era coisa da idade e que ia passar. Não passou. O guia resolveu.”<small>Roberto S., Curitiba/PR</small></p></div>
+      </div>
+
+      <div class="acordeao">
+        <details>
+          <summary>📦 O que está incluso?</summary>
+          <div class="conteudo">
+            <ul class="incluso-lista">
+              <li><b>Guia Completo do Shih Tzu (PDF)</b>: comportamento, mordidas e pulos, xixi no lugar certo, ansiedade de separação, tosa e higiene, alimentação e o plano dos primeiros 7 dias. <b>Nos dois planos.</b></li>
+              <li><b>🎁 Adestramento Básico em 7 Dias</b> <span class="preco-gratis"><s>R$&nbsp;37</s> R$&nbsp;0 hoje</span></li>
+              <li><b>🎁 Ansiedade e Latidos</b> <span class="preco-gratis"><s>R$&nbsp;27</s> R$&nbsp;0 hoje</span></li>
+              <li><b>🎁 Cardápio e Alimentos Proibidos</b> <span class="preco-gratis"><s>R$&nbsp;27</s> R$&nbsp;0 hoje</span></li>
+              <li><b>🎁 Tosa Higiênica em Casa</b> <span class="preco-gratis"><s>R$&nbsp;37</s> R$&nbsp;0 hoje</span></li>
+              <li><b>🎁 Cuidados com a Saúde: olhos, pele e dentes</b> <span class="preco-gratis"><s>R$&nbsp;29</s> R$&nbsp;0 hoje</span></li>
+            </ul>
+            <p style="font-size:13.5px;color:var(--suave);margin-top:8px">Os 5 presentes vêm no Plano Completo.</p>
+          </div>
+        </details>
+        <details>
+          <summary>🛡️ Garantia de 7 dias</summary>
+          <div class="conteudo">Leia, aplique e veja a diferença na rotina do seu Shih Tzu. Se em até 7 dias você achar que o guia não é para você, peça o reembolso e devolvemos 100% do valor. Sem perguntas.</div>
+        </details>
+      </div>
+
+      <div class="selos">
+        <div class="selo"><i>🔒</i>Compra 100% segura</div>
+        <div class="selo"><i>⚡</i>Acesso imediato</div>
+        <div class="selo"><i>📱</i>PDF no celular ou PC</div>
+        <div class="selo"><i>✅</i>Garantia de 7 dias</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true">
+  <div class="faixa-trilho">
+    <span>Feito por médica-veterinária comportamentalista</span><span>+12.400 tutores de Shih Tzu</span><span>Só reforço positivo</span><span>Feito por médica-veterinária comportamentalista</span><span>+12.400 tutores de Shih Tzu</span><span>Só reforço positivo</span>
+    <span>Feito por médica-veterinária comportamentalista</span><span>+12.400 tutores de Shih Tzu</span><span>Só reforço positivo</span><span>Feito por médica-veterinária comportamentalista</span><span>+12.400 tutores de Shih Tzu</span><span>Só reforço positivo</span>
+  </div>
+</div>
+
+<!-- 3. Gancho: carta da especialista + dores numeradas -->
+<section class="sec-creme" id="carta">
+  <div class="wrap">
+    <div class="estreito">
+      <div class="centro">
+        <span class="etiqueta">Uma carta para você, tutora e tutor</span>
+        <h2>Por que tanta gente que ama o seu Shih Tzu está <span class="cor">exausta</span> (e não conta pra ninguém)</h2>
+      </div>
+      <div class="carta">
+        <div class="carta-topo">
+          <img src="img/especialista.webp" width="400" height="400" alt="Foto da Dra. Marina Albuquerque" loading="lazy">
+          <div><b>Dra. Marina Albuquerque</b><small>Médica-veterinária comportamentalista · 14 anos atendendo cães de pequeno porte · só reforço positivo</small></div>
+        </div>
+        <p>Oi, eu sou a Marina.</p>
+        <p>Há 14 anos eu atendo cães de pequeno porte no consultório. E tem uma raça que aparece mais do que todas as outras: o Shih Tzu.</p>
+        <p>Quase sempre é a mesma cena. A tutora chega com o cachorro no colo, um pouco envergonhada, e me conta baixinho: <em>“Doutora, eu amo ele. Mas não sei mais o que fazer.”</em></p>
+        <p>Xixi no tapete da sala. Latido sem parar quando ela sai para trabalhar. Mordidinha no pé da visita. Choro na porta. Pelo embolado que acaba numa tosa cara e num cachorro tremendo de vergonha.</p>
+        <p>Uma delas, a Patrícia, me disse uma frase que eu nunca esqueci:</p>
+        <p class="destaque-frase">“Fui a dois adestradores. Nenhum resolveu. Cheguei ao ponto de ter que pagar alguém pra passear com meu próprio cachorro.”</p>
+        <p>O problema nunca foi a Patrícia. E também não é você. O problema é que quase tudo o que se ensina por aí foi feito para outros cães: para o labrador que adora petisco, para o border collie que precisa correr. <b>O Shih Tzu tem uma história diferente, e uma cabeça diferente.</b></p>
+        <p>Eu nunca usei grito, borrifador, coleira de choque ou castigo. Não precisa. Com o Shih Tzu, isso só piora as coisas. O que funciona é entender por que ele age assim e dar a ele o que ele realmente procura.</p>
+        <p>Foi por isso que eu escrevi o <b>Guia Completo do Shih Tzu</b>: para que você não precise passar pelo que a Patrícia passou.</p>
+        <p>Antes, quero que você se reconheça em pelo menos uma das 5 situações abaixo.</p>
+        <p class="assinatura">Com carinho, Marina</p>
+      </div>
+    </div>
+
+    <div class="dores">
+      <div class="dor">
+        <div class="dor-img"><img src="img/dor-1.webp" width="400" height="300" alt="Cachorro de pelo claro pulando e mordiscando a mão da tutora" loading="lazy"></div>
+        <div>
+          <h3><span class="num">1</span>As mordidas e os pulos que te deixam sem graça</h3>
+          <p>Chega visita e ele pula, late e mordisca as mãos e os pés. Você ri sem graça e pede desculpas. Por dentro, sente vergonha.</p>
+          <p>Ele não é bravo. Ele só nunca aprendeu a se acalmar. Lá pelas tantas, as pessoas começam a achar que ele é um “cachorro mimado e mal-educado”, e você sabe que não é.</p>
+          <p><b>O guia mostra como ensinar o “sentar e esperar” que desliga a euforia</b>, sem bronca.</p>
+        </div>
+      </div>
+      <div class="dor">
+        <div class="dor-img"><img src="img/dor-2.webp" width="1000" height="1000" alt="Tutora pegando as chaves na porta enquanto o cachorro pula nela" loading="lazy"></div>
+        <div>
+          <h3><span class="num">2</span>O cachorro “grudento” que tira a sua liberdade</h3>
+          <p>É só pegar a chave que ele já começa a chorar. Você sai de casa com o coração apertado e ouve o latido do corredor.</p>
+          <p>Ele te segue até o banheiro. Não dorme se você não estiver por perto. E quando você volta, tem xixi na sala, almofada rasgada e um vizinho reclamando.</p>
+          <p><b>Isso tem nome: ansiedade de separação.</b> E tem solução, passo a passo, para ele tirar uma soneca tranquila enquanto você trabalha.</p>
+        </div>
+      </div>
+      <div class="dor">
+        <div class="dor-img"><img src="img/dor-3.webp" width="400" height="300" alt="Cachorro com roupinha, encolhido no banco do carro depois da tosa" loading="lazy"></div>
+        <div>
+          <h3><span class="num">3</span>A culpa (e o gasto) com tosa e pelo embolado</h3>
+          <p>O pelo do Shih Tzu embola rápido. Aí vem o pet shop: taxa extra para desembolar, olhar de julgamento e um cachorro devolvido “raspado”, tremendo e com cara de quem não sabe o que fez de errado.</p>
+          <p>Você paga caro e ainda volta para casa com culpa.</p>
+          <p><b>O guia ensina a escovação de 5 minutos e a higiene em casa</b> que evitam os nós, a assadura e a tosa de emergência.</p>
+        </div>
+      </div>
+      <div class="dor">
+        <div class="dor-img"><img src="img/dor-4.webp" width="400" height="300" alt="Cachorro apoiado no balcão tentando pegar comida" loading="lazy"></div>
+        <div>
+          <h3><span class="num">4</span>O ladrãozinho de comida e o xixi no lugar errado</h3>
+          <p>Ele rouba o pão da mesa, pede comida com aquele olhar e come o que cai no chão. Às vezes é chocolate, uva, cebola ou osso cozido, e aí o problema vira emergência no veterinário.</p>
+          <p>E o xixi? No tapete, no pé do sofá, na sua cama. Às vezes bem na sua frente, como se fosse de propósito.</p>
+          <p><b>Não é birra.</b> O guia explica o que está por trás de cada um desses comportamentos e como resolver.</p>
+        </div>
+      </div>
+      <div class="dor">
+        <div class="dor-img"><img src="img/dor-5.webp" width="800" height="800" alt="Tutora passeando com o cachorro puxando a guia na calçada" loading="lazy"></div>
+        <div>
+          <h3><span class="num">5</span>O mito de que “com a idade passa”</h3>
+          <p>“É filhote, quando crescer melhora.” Todo mundo já ouviu isso. Mas o que eu vejo no consultório é o contrário: <b>o hábito não passa, ele se firma.</b></p>
+          <p>O cachorro de 1 ano que fazia xixi na sala vira o cachorro de 5 anos que faz xixi na sala. Só que agora é muito mais difícil mudar.</p>
+          <p>A boa notícia é que o Shih Tzu aprende em qualquer idade. Mas quanto antes você começar, mais rápido ele muda.</p>
+        </div>
+      </div>
+    </div>
+    <div class="cta-centro"><a class="btn ir-oferta" href="#oferta">Quero ajudar meu Shih Tzu →</a></div>
+  </div>
+</section>
+
+<!-- 4. Mecanismo -->
+<section class="mecanismo" id="mecanismo">
+  <div class="wrap">
+    <div class="estreito">
+      <div class="centro">
+        <span class="etiqueta">A causa que quase ninguém conta</span>
+        <h2>Seu Shih Tzu não é “mimado”.<br>Ele tem a <span style="color:#ffb3cc">Síndrome do Cão de Palácio</span>.</h2>
+      </div>
+      <p>Durante séculos, o Shih Tzu foi criado nos <b>palácios imperiais da China</b> com uma única função: ser cão de colo. Ele não caçava, não pastoreava e não vigiava a casa. O trabalho dele era ficar perto das pessoas o dia inteiro.</p>
+      <p>Essa programação continua no seu cachorro. Só que hoje ele não vive num palácio cheio de gente. Vive num apartamento, com o tutor fora o dia inteiro e uma rotina que muda toda semana.</p>
+      <div class="mec-caixa">
+        <h3>Quando o “cão de palácio” encontra a vida moderna, aparece:</h3>
+        <ul>
+          <li>Ansiedade e choro quando ele fica sozinho</li>
+          <li>Latido sem parar para “chamar” você de volta</li>
+          <li>Xixi de protesto no tapete, no sofá e na cama</li>
+          <li>Mordidas e pulos de quem foi mimado demais e nunca aprendeu limites</li>
+          <li>Apego excessivo: ele te segue pela casa o dia inteiro</li>
+        </ul>
+      </div>
+      <p>Bronca, castigo e “deixar chorar até cansar” não funcionam porque não atacam a causa. A solução é ensinar ao seu cachorro que <b>ele está seguro mesmo longe do colo</b>.</p>
+      <h3 style="margin-top:26px">É isso que faz o Método Colo Calmo, em 4 passos:</h3>
+      <div class="passos">
+        <div class="passo"><b>Porto Seguro</b><span>Você monta um cantinho que substitui o “colo” quando você não está, com cheiro, rotina e previsibilidade.</span></div>
+        <div class="passo"><b>Rotina de Palácio</b><span>Horários fixos para comer, fazer xixi, brincar e descansar. Para o Shih Tzu, a previsibilidade acalma.</span></div>
+        <div class="passo"><b>Saídas em Degraus</b><span>Você treina ausências de 30 segundos, depois 5 minutos e depois horas, sem choro e sem latido.</span></div>
+        <div class="passo"><b>Carinho com Regra</b><span>O afeto vira recompensa pelo comportamento calmo. É assim que somem as mordidas, os pulos e a “birra”.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Blocos de solução -->
+<section id="solucoes">
+  <div class="wrap">
+    <div class="solucao">
+      <div class="solucao-img">
+        <img src="img/solucao-1.webp" width="400" height="300" alt="Cachorro tranquilo deitado no sofá da sala" loading="lazy">
+        <div class="faixinha">Saia de casa<b>sem culpa</b></div>
+      </div>
+      <div>
+        <span class="passo-tag">Passos 1 e 3: Porto Seguro + Saídas em Degraus</span>
+        <h2>Saia de casa sem culpa (e sem latido no corredor)</h2>
+        <p>O seu Shih Tzu entra em pânico <b>no segundo em que você pega a chave</b>?</p>
+        <p>Isso é a Síndrome do Cão de Palácio em ação. <b>É muito comum na raça e tem solução.</b></p>
+        <p>Com o Porto Seguro e as Saídas em Degraus, ele aprende que você sempre volta. O choro para, o latido para e <b>o xixi de protesto também para</b>. No lugar disso, ele tira uma soneca enquanto você trabalha.</p>
+      </div>
+    </div>
+    <div class="solucao">
+      <div class="solucao-img">
+        <img src="img/solucao-2.webp" width="1000" height="1000" alt="Cachorro pulando em uma senhora que chega para visitar" loading="lazy">
+        <div class="faixinha">Chega de mordidas<b>e pulos na visita</b></div>
+      </div>
+      <div>
+        <span class="passo-tag">Passo 4: Carinho com Regra</span>
+        <h2>Acabe com as mordidas e os pulos de vez</h2>
+        <p>O filhote fofinho virou um <b>pequeno tirano</b> que morde os dedos e pula em todo mundo?</p>
+        <p>Isso acontece quando o carinho vem sem regra. Ele aprende que pular e morder dá atenção.</p>
+        <p>O guia ensina a criar um <b>“botão de calma”</b>: ele senta, espera e ganha o carinho. Assim você pode <b>receber visitas sem trancar o cachorro no quarto</b>.</p>
+      </div>
+    </div>
+    <div class="solucao">
+      <div class="solucao-img">
+        <img src="img/solucao-3.webp" width="1000" height="1000" alt="Cachorro com as patas na mesa comendo um bolo de chocolate" loading="lazy">
+        <div class="faixinha">Fim do roubo<b>de comida</b></div>
+      </div>
+      <div>
+        <span class="passo-tag">Passo 2: Rotina de Palácio</span>
+        <h2>Evite uma ida de emergência ao veterinário</h2>
+        <p>Pedir comida na mesa, roubar o que cai no chão, comer o lixo: para o Shih Tzu, comer é uma forma de chamar atenção.</p>
+        <p>Isso não é só chato, <b>é perigoso</b>. Chocolate, uva, cebola e osso cozido podem intoxicar um cão pequeno em minutos.</p>
+        <p>Com a Rotina de Palácio e o capítulo de alimentação, você sabe <b>o que ele pode comer, quanto e quando</b>, e ele para de pedir e de roubar.</p>
+      </div>
+    </div>
+    <div class="solucao">
+      <div class="solucao-img">
+        <img src="img/solucao-4.webp" width="1000" height="1000" alt="Cachorro recém-tosado sentado no banco do carro" loading="lazy">
+        <div class="faixinha">Pelo macio<b>sem nós e sem culpa</b></div>
+      </div>
+      <div>
+        <span class="passo-tag">Porto Seguro aplicado à higiene</span>
+        <h2>Pelo bonito e sem aquele olhar de culpa</h2>
+        <p>No pet shop, você é julgada, paga taxa extra e recebe de volta um cachorro raspado, tremendo e com cara de “o que eu fiz de errado?”.</p>
+        <p>O guia ensina a <b>escovação de 5 minutos</b> que evita os nós, a limpeza dos olhos e a higiene íntima em casa, <b>sem o cachorro fugir ou morder</b>, porque ele aprende que aquele momento é seguro.</p>
+        <p>Você economiza na tosa e o seu Shih Tzu fica bonito e confortável.</p>
+      </div>
+    </div>
+    <div class="cta-centro"><a class="btn ir-oferta" href="#oferta">Ver os planos →</a></div>
+  </div>
+</section>
+
+<!-- 6. Depoimentos -->
+<section class="sec-creme" id="depoimentos">
+  <div class="wrap">
+    <div class="centro">
+      <span class="etiqueta">Quem já usou</span>
+      <h2>O que as tutoras e os tutores estão dizendo</h2>
+    </div>
+    <div class="deps" style="margin-top:24px">
+      <div class="dep">
+        <img src="img/dep-1.webp" width="600" height="600" alt="Patrícia abraçada ao seu cachorro" loading="lazy">
+        <div class="dep-corpo">
+          <span class="estrelas">★★★★★</span>
+          <h3>“Dois adestradores e nada. O guia resolveu.”</h3>
+          <p>Já tinha gastado com dois adestradores e nenhum resolveu. Tive que pagar alguém pra passear com meu próprio cachorro, porque ele puxava e latia pra tudo. Com o Método Colo Calmo, em 3 semanas eu voltei a passear com ele sozinha.</p>
+          <p class="autor">Patrícia L.<small>Recife/PE</small></p>
+        </div>
+      </div>
+      <div class="dep">
+        <img src="img/dep-2.webp" width="526" height="526" alt="Fernanda sorrindo ao lado do seu cachorro" loading="lazy">
+        <div class="dep-corpo">
+          <span class="estrelas">★★★★★</span>
+          <h3>“Hoje ele fica 4 horas sozinho”</h3>
+          <p>O Thor chorava e latia até eu voltar, e o síndico já tinha reclamado duas vezes. Segui as Saídas em Degraus e hoje ele fica 4 horas sozinho, tranquilo. Os vizinhos agradeceram!</p>
+          <p class="autor">Fernanda A.<small>Rio de Janeiro/RJ</small></p>
+        </div>
+      </div>
+      <div class="dep">
+        <img src="img/dep-3.webp" width="526" height="526" alt="Sandra abraçando o seu cachorro em casa" loading="lazy">
+        <div class="dep-corpo">
+          <span class="estrelas">★★★★★</span>
+          <h3>“Acabou o xixi no tapete”</h3>
+          <p>A Pipoca fazia xixi no tapete toda vez que eu saía. Eu achava que era pirraça. Quando entendi a Síndrome do Cão de Palácio, tudo fez sentido. Em 10 dias, acabou.</p>
+          <p class="autor">Sandra M.<small>Porto Alegre/RS</small></p>
+        </div>
+      </div>
+    </div>
+    <div class="deps-texto">
+      <div class="dep-texto"><span class="estrelas">★★★★★</span><p>“A parte de tosa higiênica em casa já pagou o guia no primeiro mês. Ele nem treme mais na hora de escovar.”</p><p class="autor">Luciana P. <small>· Goiânia/GO</small></p></div>
+      <div class="dep-texto"><span class="estrelas">★★★★★</span><p>“Meu Shih Tzu tem 7 anos e eu achava que não tinha mais jeito. Ele aprendeu a esperar na caminha enquanto a gente almoça.”</p><p class="autor">Marcos T. <small>· Campinas/SP</small></p></div>
+      <div class="dep-texto"><span class="estrelas">★★★★★</span><p>“Texto simples, direto e carinhoso. Li no celular no ônibus e comecei no mesmo dia.”</p><p class="autor">Aline C. <small>· Salvador/BA</small></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Estatísticas -->
+<section id="resultados">
+  <div class="wrap">
+    <div class="centro">
+      <span class="etiqueta">Resultados</span>
+      <h2>Resultados de quem aplicou o método</h2>
+    </div>
+    <div class="stats" style="margin-top:18px">
+      <div class="stat"><span class="anel" style="--p:93"><b>93%</b></span><p>notaram <b>menos xixi fora do lugar</b> em até 14 dias.</p></div>
+      <div class="stat"><span class="anel" style="--p:89"><b>89%</b></span><p>disseram que o cachorro <b>chora e late menos</b> quando fica sozinho.</p></div>
+      <div class="stat"><span class="anel" style="--p:91"><b>91%</b></span><p>viram <b>menos mordidas e pulos</b> nas visitas e nas brincadeiras.</p></div>
+      <div class="stat"><span class="anel" style="--p:86"><b>86%</b></span><p>passaram a fazer a <b>escovação e a higiene em casa</b> sem estresse.</p></div>
+    </div>
+    <p class="nota-pesquisa">*Pesquisa interna com 1.126 leitores do guia, que responderam após 30 dias de uso. Os resultados variam de cachorro para cachorro e dependem da aplicação dos passos.</p>
+  </div>
+</section>
+
+<!-- 8. Tabela comparativa -->
+<section class="sec-rosa" id="comparativo">
+  <div class="wrap">
+    <div class="estreito">
+      <div class="centro">
+        <h2>Pare de seguir dica genérica</h2>
+        <p class="sub-sec">Vídeo solto na internet trata todo cachorro como se fosse labrador. O Shih Tzu tem outra história, e o guia foi feito para ela.</p>
+      </div>
+      <div class="tabela-wrap">
+        <table class="comp">
+          <thead>
+            <tr><th></th><th class="nos">Guia Completo do Shih Tzu</th><th>Vídeos soltos</th><th>Adestrador particular</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Feito para o Shih Tzu</td><td class="nos"><span class="sim">✓</span></td><td><span class="nao">✕</span></td><td><span class="nao">✕</span><small>raramente</small></td></tr>
+            <tr><td>Ataca a causa (Cão de Palácio)</td><td class="nos"><span class="sim">✓</span></td><td><span class="nao">✕</span></td><td><span class="nao">✕</span></td></tr>
+            <tr><td>Xixi, latido, mordida e ansiedade num só lugar</td><td class="nos"><span class="sim">✓</span></td><td><span class="nao">✕</span><small>tudo espalhado</small></td><td><span class="sim">✓</span></td></tr>
+            <tr><td>Tosa, higiene e alimentação</td><td class="nos"><span class="sim">✓</span></td><td><span class="nao">✕</span></td><td><span class="nao">✕</span></td></tr>
+            <tr><td>Só reforço positivo</td><td class="nos"><span class="sim">✓</span></td><td><span class="nao">✕</span><small>depende</small></td><td><span class="nao">✕</span><small>depende</small></td></tr>
+            <tr><td>No seu horário, quantas vezes quiser</td><td class="nos"><span class="sim">✓</span></td><td><span class="sim">✓</span></td><td><span class="nao">✕</span></td></tr>
+            <tr><td>Investimento</td><td class="nos">a partir de <span class="nowrap" data-preco="basico">R$&nbsp;10,90</span><small>pagamento único</small></td><td>grátis<small>mas confuso</small></td><td>R$&nbsp;150+<small>por aula</small></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cta-centro"><a class="btn ir-oferta" href="#oferta">Quero o guia feito para o Shih Tzu →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Oferta final (planos) -->
+<section id="oferta">
+  <div class="wrap">
+    <div class="centro">
+      <span class="etiqueta">Oferta de lançamento</span>
+      <h2>Escolha o seu plano e comece <span class="cor">hoje</span></h2>
+      <p class="sub-sec">Pagamento único, sem mensalidade. Você recebe o acesso no seu e-mail logo depois da compra.</p>
+    </div>
+
+    <div class="planos">
+      <!-- PLANO COMPLETO (primeiro no mobile, à direita no desktop) -->
+      <div class="plano plano-completo">
+        <span class="plano-selo">⭐ MAIS ESCOLHIDO</span>
+        <img class="plano-img" src="img/hero-guia.webp" width="1000" height="1000" alt="Plano Completo: Guia Completo do Shih Tzu e os 5 guias bônus" loading="lazy">
+        <div class="plano-nome">COMPLETO</div>
+        <div class="plano-preco"><s data-preco="completoAncora">R$&nbsp;97</s> <b data-preco="completo">R$&nbsp;29,90</b></div>
+        <p class="plano-sub">Pagamento único · guia + 5 presentes</p>
+        <ul class="plano-lista">
+          <li><span><b>Guia Completo do Shih Tzu</b> (PDF): comportamento, mordidas e pulos, xixi no lugar certo, ansiedade de separação, tosa e higiene, alimentação e o plano dos primeiros 7 dias</span></li>
+          <li class="bonus"><span>🎁 Adestramento Básico em 7 Dias</span><span class="gratis"><s>R$&nbsp;37</s> R$&nbsp;0</span></li>
+          <li class="bonus"><span>🎁 Ansiedade e Latidos</span><span class="gratis"><s>R$&nbsp;27</s> R$&nbsp;0</span></li>
+          <li class="bonus"><span>🎁 Cardápio e Alimentos Proibidos</span><span class="gratis"><s>R$&nbsp;27</s> R$&nbsp;0</span></li>
+          <li class="bonus"><span>🎁 Tosa Higiênica em Casa</span><span class="gratis"><s>R$&nbsp;37</s> R$&nbsp;0</span></li>
+          <li class="bonus"><span>🎁 Cuidados com a Saúde: olhos, pele e dentes</span><span class="gratis"><s>R$&nbsp;29</s> R$&nbsp;0</span></li>
+        </ul>
+        <!-- PLACEHOLDER: o href é trocado pelo JS por CHECKOUT_COMPLETO -->
+        <a class="btn btn-plano cta-compra" data-checkout="completo" href="#oferta">Quero o Completo →</a>
+        <p class="seguro">🔒 Compra segura · acesso imediato por e-mail</p>
+      </div>
+
+      <!-- PLANO BÁSICO: o botão abre o pop-up de upgrade (não vai direto ao checkout) -->
+      <div class="plano plano-basico">
+        <img class="plano-img" src="img/capa-guia.webp" width="700" height="980" alt="Plano Básico: capa do Guia Completo do Shih Tzu" loading="lazy">
+        <div class="plano-nome">BÁSICO</div>
+        <div class="plano-preco"><s data-preco="basicoAncora">R$&nbsp;47</s> <b data-preco="basico">R$&nbsp;10,90</b></div>
+        <p class="plano-sub">Pagamento único · só o guia</p>
+        <ul class="plano-lista">
+          <li><span><b>Guia Completo do Shih Tzu</b> (PDF): comportamento, mordidas e pulos, xixi no lugar certo, ansiedade de separação, tosa e higiene, alimentação e o plano dos primeiros 7 dias</span></li>
+          <li class="nao-incl"><span>Adestramento Básico em 7 Dias</span><span class="tag">não incluso</span></li>
+          <li class="nao-incl"><span>Ansiedade e Latidos</span><span class="tag">não incluso</span></li>
+          <li class="nao-incl"><span>Cardápio e Alimentos Proibidos</span><span class="tag">não incluso</span></li>
+          <li class="nao-incl"><span>Tosa Higiênica em Casa</span><span class="tag">não incluso</span></li>
+          <li class="nao-incl"><span>Cuidados com a Saúde</span><span class="tag">não incluso</span></li>
+        </ul>
+        <button type="button" class="btn btn-sec btn-plano" id="btnBasico" aria-haspopup="dialog" onclick="abrirUpgrade()">Quero só o Básico</button>
+        <p class="seguro">🔒 Compra segura · acesso imediato por e-mail</p>
+      </div>
+    </div>
+
+    <div class="garantia">
+      <div class="garantia-selo"><b>7</b><small>DIAS DE</small><small>GARANTIA</small></div>
+      <div>
+        <h3>Garantia incondicional de 7 dias</h3>
+        <p>Leia o guia, aplique os passos e veja a diferença no seu Shih Tzu. Se em até 7 dias você não gostar, por qualquer motivo, é só pedir o reembolso e devolvemos 100% do valor. O risco é todo nosso.</p>
+      </div>
+    </div>
+
+    <div class="selos oferta-selos">
+      <div class="selo"><i>🔒</i>Compra 100% segura</div>
+      <div class="selo"><i>⚡</i>Acesso imediato por e-mail</div>
+      <div class="selo"><i>📱</i>Formato PDF</div>
+      <div class="selo"><i>✅</i>Garantia de 7 dias</div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. FAQ -->
+<section class="sec-creme" id="faq">
+  <div class="wrap">
+    <div class="centro"><h2>Perguntas frequentes</h2></div>
+    <div class="faq acordeao" style="margin-top:16px">
+      <details><summary>Qual a diferença entre o Básico e o Completo?</summary><div class="conteudo"><p><b>Básico (<span data-preco="basico">R$&nbsp;10,90</span>):</b> o Guia Completo do Shih Tzu em PDF, com comportamento, mordidas e pulos, xixi no lugar certo, ansiedade de separação, tosa e higiene, alimentação e o plano dos primeiros 7 dias.</p><p><b>Completo (<span data-preco="completo">R$&nbsp;29,90</span>):</b> o mesmo guia e mais os 5 presentes: Adestramento Básico em 7 Dias, Ansiedade e Latidos, Cardápio e Alimentos Proibidos, Tosa Higiênica em Casa e Cuidados com a Saúde (olhos, pele e dentes). Os dois são pagamento único.</p></div></details>
+      <details><summary>Em quanto tempo vejo resultado?</summary><div class="conteudo">A maioria dos tutores percebe diferença nos primeiros 3 a 7 dias, principalmente no xixi fora do lugar e no choro quando sai de casa. A ansiedade de separação mais forte costuma levar de 2 a 4 semanas de Saídas em Degraus. Cada cachorro tem o seu ritmo.</div></details>
+      <details><summary>Meu Shih Tzu já é adulto (ou idoso). Ainda dá tempo?</summary><div class="conteudo">Dá, sim. O Shih Tzu aprende em qualquer idade. O guia traz ajustes para filhotes, adultos e idosos. Com cachorro mais velho pode levar alguns dias a mais, mas funciona.</div></details>
+      <details><summary>“Com a idade passa”? Não é melhor esperar?</summary><div class="conteudo">Infelizmente, não passa. Xixi fora do lugar, latido e mordida viram hábito com o tempo e ficam mais difíceis de mudar. Quanto antes você começar, mais fácil.</div></details>
+      <details><summary>O método usa castigo, grito ou borrifador?</summary><div class="conteudo">Nunca. O Método Colo Calmo usa só reforço positivo. Com o Shih Tzu, castigo aumenta a ansiedade e piora o xixi de protesto e as mordidas.</div></details>
+      <details><summary>Não tenho tempo. Vou conseguir aplicar?</summary><div class="conteudo">Vai. Os exercícios levam de 5 a 10 minutos por dia e entram na rotina que você já tem: na hora da comida, antes de sair e quando você chega em casa.</div></details>
+      <details><summary>Como recebo o guia? É um livro físico?</summary><div class="conteudo">Não é físico. É um PDF que chega no seu e-mail logo depois da compra. Você lê no celular, no tablet ou no computador e pode imprimir se quiser.</div></details>
+      <details><summary>O guia substitui o veterinário?</summary><div class="conteudo">Não. O guia trata de comportamento, rotina, higiene e alimentação no dia a dia. Se o seu Shih Tzu tiver algum sintoma de saúde (dor, sangue no xixi, coceira forte, olho vermelho), leve-o ao médico-veterinário.</div></details>
+      <details><summary>E se eu não gostar?</summary><div class="conteudo">Você tem 7 dias de garantia incondicional. Se não gostar, é só pedir o reembolso dentro desse prazo e devolvemos 100% do valor.</div></details>
+    </div>
+    <div class="cta-centro"><a class="btn ir-oferta" href="#oferta">Escolher meu plano →</a></div>
+  </div>
+</section>
+
+<footer class="rodape">
+  <div class="wrap">
+    <a class="marca" href="#">🐾 Shih Tzu <span>Feliz</span></a>
+    <!-- PLACEHOLDER: links legais (Termos, Privacidade, Contato) — trocar "#" pelas páginas reais -->
+    <nav aria-label="Links legais">
+      <a href="#">Termos de Uso</a>
+      <a href="#">Política de Privacidade</a>
+      <a href="#">Contato</a>
+    </nav>
+    <p>Este é um produto digital (PDF). As informações do guia têm caráter educativo e não substituem a consulta com um médico-veterinário. Os resultados variam de acordo com o cachorro, a rotina e a aplicação do método. Este site não faz parte do Facebook, do Instagram ou da Meta Platforms, Inc.</p>
+    <p>© 2026 Shih Tzu Feliz. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- CTA fixo no mobile (rola até #oferta) -->
+<div class="fixo" id="fixo"><a class="btn ir-oferta" href="#oferta">Ver planos · a partir de <span data-preco="basico">R$&nbsp;10,90</span></a></div>
+
+<!-- Pop-up de upgrade (abre ao clicar no Básico) -->
+<div class="popup-fundo" id="popup-upgrade" hidden>
+  <div class="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitulo">
+    <button type="button" class="popup-x" id="popupX" aria-label="Fechar">×</button>
+    <span class="popup-tag">⏰ ESPERA! OFERTA ÚNICA</span>
+    <img class="popup-img" src="img/bonus-todos.webp" width="1000" height="380" alt="Os 5 guias bônus do Plano Completo" loading="lazy">
+    <h2 id="popupTitulo">Leve o <b>Completo</b> por apenas <b data-preco="upgrade">R$&nbsp;18,90</b></h2>
+    <p class="popup-sub">+5 bônus por só <b data-preco="diferenca">R$&nbsp;8</b> a mais que o Básico</p>
+    <div class="popup-precos"><s data-preco="completo">R$&nbsp;29,90</s> <b data-preco="upgrade">R$&nbsp;18,90</b></div>
+    <ul class="popup-lista">
+      <li><span><b>Guia Completo do Shih Tzu</b> (o mesmo do Básico)</span></li>
+      <li>Adestramento Básico em 7 Dias</li>
+      <li>Ansiedade e Latidos</li>
+      <li>Cardápio e Alimentos Proibidos</li>
+      <li>Tosa Higiênica em Casa</li>
+      <li>Cuidados com a Saúde: olhos, pele e dentes</li>
+    </ul>
+    <!-- PLACEHOLDER: o href é trocado pelo JS por CHECKOUT_UPGRADE -->
+    <a class="btn cta-compra" data-checkout="upgrade" href="#oferta"><span>SIM, QUERO O COMPLETO POR <span class="nowrap" data-preco="upgrade">R$&nbsp;18,90</span></span></a>
+    <!-- PLACEHOLDER: o href é trocado pelo JS por CHECKOUT_BASICO -->
+    <a class="popup-nao cta-compra" data-checkout="basico" href="#oferta">Não, quero só o Básico</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var P = window.PRECOS || {};
+  var R = 'R$ ';
+
+  /* Preços: preenche [data-preco] a partir de window.PRECOS (o HTML já tem o texto como reserva) */
+  function num(v){ return parseFloat(String(v).replace(/\./g,'').replace(',', '.')); }
+  function fmt(n){ return (Math.round(n * 100) % 100 === 0) ? String(Math.round(n)) : n.toFixed(2).replace('.', ','); }
+  var valores = {
+    basico: P.basico, basicoAncora: P.basicoAncora,
+    completo: P.completo, completoAncora: P.completoAncora,
+    upgrade: P.upgrade
+  };
+  if (P.upgrade && P.basico) {
+    var d = num(P.upgrade) - num(P.basico);
+    if (d > 0) valores.diferenca = fmt(d);
+  }
+  document.querySelectorAll('[data-preco]').forEach(function(el){
+    var v = valores[el.getAttribute('data-preco')];
+    if (v !== undefined && v !== null && v !== '') el.textContent = R + v;
+  });
+
+  /* Checkout: cada a.cta-compra recebe o link do seu plano + a query string da página (UTMs) */
+  var CHECKOUTS = { basico: CHECKOUT_BASICO, upgrade: CHECKOUT_UPGRADE, completo: CHECKOUT_COMPLETO };
+  var qs = window.location.search.replace(/^\?/, '');
+  function comQuery(url){
+    if (!qs) return url;
+    var hash = '', i = url.indexOf('#');
+    if (i > -1) { hash = url.slice(i); url = url.slice(0, i); }
+    return url + (url.indexOf('?') > -1 ? '&' : '?') + qs + hash;
+  }
+  document.querySelectorAll('a.cta-compra').forEach(function(a){
+    var url = CHECKOUTS[a.getAttribute('data-checkout')];
+    if (url && url !== '#') a.href = comQuery(url);
+  });
+
+  /* Pop-up de upgrade */
+  var fundo = document.getElementById('popup-upgrade');
+  var fechaX = document.getElementById('popupX');
+  var ultimoFoco = null;
+  window.abrirUpgrade = function(){
+    ultimoFoco = document.activeElement;
+    fundo.hidden = false;
+    document.body.classList.add('popup-aberto');
+    fechaX.focus();
+  };
+  window.fecharUpgrade = function(){
+    fundo.hidden = true;
+    document.body.classList.remove('popup-aberto');
+    if (ultimoFoco && ultimoFoco.focus) ultimoFoco.focus({ preventScroll: true });
+  };
+  fechaX.addEventListener('click', window.fecharUpgrade);
+  fundo.addEventListener('click', function(e){ if (e.target === fundo) window.fecharUpgrade(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !fundo.hidden) window.fecharUpgrade(); });
+
+  /* Links internos (CTAs que não são de compra e links de compra ainda sem checkout): rolagem suave até #oferta */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var alvo = a.getAttribute('href');
+    if (alvo === '#') return;
+    var el = document.querySelector(alvo);
+    if (!el) return;
+    e.preventDefault();
+    if (!fundo.hidden) window.fecharUpgrade();
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  /* Galeria do hero */
+  var principal = document.getElementById('fotoPrincipal');
+  document.querySelectorAll('.miniaturas button').forEach(function(b){
+    b.addEventListener('click', function(){
+      principal.src = b.getAttribute('data-src');
+      principal.alt = b.getAttribute('data-alt');
+      document.querySelectorAll('.miniaturas button').forEach(function(x){ x.classList.remove('ativo'); });
+      b.classList.add('ativo');
+    });
+  });
+
+  /* CTA fixo no mobile: aparece depois do hero e some quando a oferta está na tela */
+  var fixo = document.getElementById('fixo'), hero = document.getElementById('topo'), oferta = document.getElementById('oferta');
+  function atualizaFixo(){
+    var r = oferta.getBoundingClientRect();
+    var ofertaVisivel = r.top < window.innerHeight && r.bottom > 0;
+    fixo.classList.toggle('ativo', hero.getBoundingClientRect().bottom < 0 && !ofertaVisivel);
+  }
+  window.addEventListener('scroll', atualizaFixo, { passive: true });
+  window.addEventListener('resize', atualizaFixo);
+  atualizaFixo();
+})();
+</script>
+</body>
+</html>
